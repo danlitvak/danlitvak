@@ -24,6 +24,7 @@ I'm looking for a co-op starting January or May 2027, for 4 to 12 months.
 | Project | What it is | Stack |
 |---|---|---|
 | **[pixelbar](https://github.com/danlitvak/pixelbar)** | A pixel-art status column for my Windows desktop: eleven widgets, including what each Claude Code and Codex session is doing, drawn by one native window for a fraction of a percent of the CPU. | C++20 · Win32 · DXGI |
+| **[rl-input-overlay](https://github.com/danlitvak/rl-input-overlay)** | A click-through overlay that shows my Rocket League keys and mouse buttons on a Discord screen share: one native window that reads input passively, never opens the game's process, and redraws in under a third of a millisecond. | C++17 · Win32 · GDI+ |
 | **[fpga-hft](https://github.com/danlitvak/fpga-hft)** | A market-data path for a DE10-Lite FPGA: parser, order book, signal engine and a stateful risk gate with a fixed 5-cycle decision latency, checked by 47 cocotb tests (simulation only so far). | SystemVerilog · cocotb |
 | **[vulkan-compute-lab](https://github.com/danlitvak/vulkan-compute-lab)** | Compute shaders with live reload and no graphics pipeline: an all-pairs N-body galaxy at 79 fps with 65k bodies, a progressive path tracer and a 32k-agent flock. | C++20 · Vulkan · GLSL |
 | **[riscv-pipeline-sim](https://github.com/danlitvak/riscv-pipeline-sim)** | A cycle-accurate 5-stage RV32I pipeline with forwarding and a load-use interlock, stepped in the browser. 63 tests, six of them hand-computed cycle-by-cycle traces. | TypeScript · React |
