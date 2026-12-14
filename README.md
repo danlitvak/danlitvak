@@ -16,7 +16,7 @@ I'm looking for a co-op starting January or May 2027, for 4 to 12 months.
 |---|---|
 | **Kitchen'sGuardian** · CTO, since August 2026 | I lead the technical side of the company's AI kitchen manager app. |
 | **[SayAble](https://sayable.ca)** · technical co-founder | Classroom speaking assessment: a student answers a teacher's question out loud, and the teacher gets the transcript and a suggested mark against their own key points. |
-| **[TT Coach](https://dmtt-zeta.vercel.app)** · client project | A coaching platform built for a table tennis coach, with paid self-paced courses (Stripe), protected video (Mux), a student portal and an admin dashboard. |
+| **[TT Coach](https://dmtt-zeta.vercel.app)** · client project, until November 2026 | A coaching platform built for a table tennis coach, with paid self-paced courses (Stripe), protected video (Mux), a student portal and an admin dashboard. |
 | **[Calculus Lab](https://danlitvak.github.io/tutoring/)** · tutoring, until September 2026 | Interactive calculus demos I built for the students I tutored. |
 
 ## Recent projects
